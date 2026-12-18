@@ -32,7 +32,7 @@ export default function Footer() {
           </ul>
         </div>
       </div>
-      <div className="container footer-base">© {new Date().getFullYear()} Nextag. All rights reserved.</div>
+      <div className="container footer-base">© {new Date().getFullYear()} Nextag. All rights reserved.Site by Hassan Qurban</div>
     </footer>
   );
 }
